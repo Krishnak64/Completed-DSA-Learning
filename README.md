@@ -146,6 +146,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0043-multiply-strings](https://github.com/Krishnak64/Completed-DSA-Learning/tree/master/0043-multiply-strings) |
 | [0072-edit-distance](https://github.com/Krishnak64/Completed-DSA-Learning/tree/master/0072-edit-distance) |
 | [0091-decode-ways](https://github.com/Krishnak64/Completed-DSA-Learning/tree/master/0091-decode-ways) |
+| [0115-distinct-subsequences](https://github.com/Krishnak64/Completed-DSA-Learning/tree/master/0115-distinct-subsequences) |
 | [0125-valid-palindrome](https://github.com/Krishnak64/Completed-DSA-Learning/tree/master/0125-valid-palindrome) |
 | [0131-palindrome-partitioning](https://github.com/Krishnak64/Completed-DSA-Learning/tree/master/0131-palindrome-partitioning) |
 | [0171-excel-sheet-column-number](https://github.com/Krishnak64/Completed-DSA-Learning/tree/master/0171-excel-sheet-column-number) |
@@ -556,6 +557,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0072-edit-distance](https://github.com/Krishnak64/Completed-DSA-Learning/tree/master/0072-edit-distance) |
 | [0091-decode-ways](https://github.com/Krishnak64/Completed-DSA-Learning/tree/master/0091-decode-ways) |
 | [0096-unique-binary-search-trees](https://github.com/Krishnak64/Completed-DSA-Learning/tree/master/0096-unique-binary-search-trees) |
+| [0115-distinct-subsequences](https://github.com/Krishnak64/Completed-DSA-Learning/tree/master/0115-distinct-subsequences) |
 | [0120-triangle](https://github.com/Krishnak64/Completed-DSA-Learning/tree/master/0120-triangle) |
 | [0131-palindrome-partitioning](https://github.com/Krishnak64/Completed-DSA-Learning/tree/master/0131-palindrome-partitioning) |
 | [0198-house-robber](https://github.com/Krishnak64/Completed-DSA-Learning/tree/master/0198-house-robber) |
