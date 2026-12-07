@@ -133,6 +133,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Recursion
 |  |
 | ------- |
+| [0010-regular-expression-matching](https://github.com/Krishnak64/Completed-DSA-Learning/tree/master/0010-regular-expression-matching) |
 | [0025-reverse-nodes-in-k-group](https://github.com/Krishnak64/Completed-DSA-Learning/tree/master/0025-reverse-nodes-in-k-group) |
 | [0509-fibonacci-number](https://github.com/Krishnak64/Completed-DSA-Learning/tree/master/0509-fibonacci-number) |
 ## String
@@ -140,6 +141,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0003-longest-substring-without-repeating-characters](https://github.com/Krishnak64/Completed-DSA-Learning/tree/master/0003-longest-substring-without-repeating-characters) |
 | [0006-zigzag-conversion](https://github.com/Krishnak64/Completed-DSA-Learning/tree/master/0006-zigzag-conversion) |
+| [0010-regular-expression-matching](https://github.com/Krishnak64/Completed-DSA-Learning/tree/master/0010-regular-expression-matching) |
 | [0012-integer-to-roman](https://github.com/Krishnak64/Completed-DSA-Learning/tree/master/0012-integer-to-roman) |
 | [0020-valid-parentheses](https://github.com/Krishnak64/Completed-DSA-Learning/tree/master/0020-valid-parentheses) |
 | [0038-count-and-say](https://github.com/Krishnak64/Completed-DSA-Learning/tree/master/0038-count-and-say) |
@@ -549,6 +551,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Dynamic Programming
 |  |
 | ------- |
+| [0010-regular-expression-matching](https://github.com/Krishnak64/Completed-DSA-Learning/tree/master/0010-regular-expression-matching) |
 | [0042-trapping-rain-water](https://github.com/Krishnak64/Completed-DSA-Learning/tree/master/0042-trapping-rain-water) |
 | [0045-jump-game-ii](https://github.com/Krishnak64/Completed-DSA-Learning/tree/master/0045-jump-game-ii) |
 | [0062-unique-paths](https://github.com/Krishnak64/Completed-DSA-Learning/tree/master/0062-unique-paths) |
