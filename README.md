@@ -6,6 +6,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Linked List
 |  |
 | ------- |
+| [0002-add-two-numbers](https://github.com/Krishnak64/Completed-DSA-Learning/tree/master/0002-add-two-numbers) |
 | [0025-reverse-nodes-in-k-group](https://github.com/Krishnak64/Completed-DSA-Learning/tree/master/0025-reverse-nodes-in-k-group) |
 | [0061-rotate-list](https://github.com/Krishnak64/Completed-DSA-Learning/tree/master/0061-rotate-list) |
 | [0114-flatten-binary-tree-to-linked-list](https://github.com/Krishnak64/Completed-DSA-Learning/tree/master/0114-flatten-binary-tree-to-linked-list) |
@@ -33,6 +34,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Math
 |  |
 | ------- |
+| [0002-add-two-numbers](https://github.com/Krishnak64/Completed-DSA-Learning/tree/master/0002-add-two-numbers) |
 | [0009-palindrome-number](https://github.com/Krishnak64/Completed-DSA-Learning/tree/master/0009-palindrome-number) |
 | [0012-integer-to-roman](https://github.com/Krishnak64/Completed-DSA-Learning/tree/master/0012-integer-to-roman) |
 | [0029-divide-two-integers](https://github.com/Krishnak64/Completed-DSA-Learning/tree/master/0029-divide-two-integers) |
@@ -139,6 +141,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Recursion
 |  |
 | ------- |
+| [0002-add-two-numbers](https://github.com/Krishnak64/Completed-DSA-Learning/tree/master/0002-add-two-numbers) |
 | [0010-regular-expression-matching](https://github.com/Krishnak64/Completed-DSA-Learning/tree/master/0010-regular-expression-matching) |
 | [0025-reverse-nodes-in-k-group](https://github.com/Krishnak64/Completed-DSA-Learning/tree/master/0025-reverse-nodes-in-k-group) |
 | [0509-fibonacci-number](https://github.com/Krishnak64/Completed-DSA-Learning/tree/master/0509-fibonacci-number) |
