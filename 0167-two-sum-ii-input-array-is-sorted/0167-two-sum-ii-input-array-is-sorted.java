@@ -1,8 +1,7 @@
 class Solution {
     public int[] twoSum(int[] numbers, int target) {
-        int n = numbers.length;
         int start = 0;
-        int end = n - 1;
+        int end = numbers.length - 1;
         int res[] = new int[2];
 
         while(start < end) {
@@ -17,11 +16,14 @@ class Solution {
             }
 
             if(sum == target) {
-                res[0] = start+1;
-                res[1] = end+1;
+                int n1 = start + 1;
+                int n2 = end + 1;
+                res[0] = n1;
+                res[1] = n2;
                 return res;
             }
         }
+
         return res;
     }
 }
